@@ -1,0 +1,12 @@
+assay,Macrophages,AT2,Basal,EC_venous,T_cell_lineage,Fibroblasts,Multiciliated_lineage,B_cell_lineage,Secretory,Monocytes,Dendritic_cells
+Macrophages,115,85,50,84,93,84,91,78,88,95,102
+AT2,85,86,27,72,68,72,67,61,64,80,79
+Basal,50,27,97,57,62,52,93,47,96,42,71
+EC_venous,84,72,57,106,80,83,90,71,87,83,96
+T_cell_lineage,93,68,62,80,114,77,94,81,91,86,102
+Fibroblasts,84,72,52,83,77,101,85,71,85,81,91
+Multiciliated_lineage,91,67,93,90,94,85,138,76,125,82,108
+B_cell_lineage,78,61,47,71,81,71,76,88,74,77,86
+Secretory,88,64,96,87,91,85,125,74,137,79,104
+Monocytes,95,80,42,83,86,81,82,77,79,103,96
+Dendritic_cells,102,79,71,96,102,91,108,86,104,96,127

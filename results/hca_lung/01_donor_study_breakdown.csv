@@ -1,0 +1,12 @@
+study,n_samples,n_unique_donors,n_smoking_never,n_smoking_former,n_smoking_active,n_smoking_na,n_tumor_adjacent
+Banovich_Kropski_2020,41,38,13,9,17,2,0
+Barbry_Leroy_2020,33,10,23,10,0,0,0
+Nawijn_2021,15,10,12,3,0,0,0
+Seibold_2020,14,14,7,0,7,0,0
+Meyer_2019,12,3,8,0,4,0,0
+Teichmann_Meyer_2019,11,6,0,4,7,0,0
+Misharin_2021,10,2,0,0,0,10,0
+Jain_Misharin_2021,9,7,4,0,0,5,0
+Lafyatis_Rojas_2019,8,6,7,1,0,0,0
+Misharin_Budinger_2018,8,8,5,1,2,0,0
+Krasnow_2020,5,3,4,1,0,0,5

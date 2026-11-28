@@ -1,0 +1,12 @@
+assay,n_assay_cols,n_smap_rows,all_cols_in_coldata_rownames,identical_order_with_coldata,all_cols_in_smap_colname,all_smap_primary_in_coldata
+Macrophages,115,115,TRUE,FALSE,TRUE,TRUE
+AT2,86,86,TRUE,FALSE,TRUE,TRUE
+Basal,97,97,TRUE,FALSE,TRUE,TRUE
+EC_venous,106,106,TRUE,FALSE,TRUE,TRUE
+T_cell_lineage,114,114,TRUE,FALSE,TRUE,TRUE
+Fibroblasts,101,101,TRUE,FALSE,TRUE,TRUE
+Multiciliated_lineage,138,138,TRUE,FALSE,TRUE,TRUE
+B_cell_lineage,88,88,TRUE,FALSE,TRUE,TRUE
+Secretory,137,137,TRUE,FALSE,TRUE,TRUE
+Monocytes,103,103,TRUE,FALSE,TRUE,TRUE
+Dendritic_cells,127,127,TRUE,FALSE,TRUE,TRUE

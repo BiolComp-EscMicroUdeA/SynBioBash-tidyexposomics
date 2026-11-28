@@ -1,0 +1,4 @@
+"assay","n_features","n_samples","storage_class","n_na","pct_zero","n_zero_var_features","n_na_var_features","min_val","q25_val","median_val","q75_val","max_val","is_integer_like","triggers_log2_gt50"
+"Gene Expression",28714,108,"matrix/array",0,0,0,0,0.00360635912557808,0.951436263931616,0.998982020559084,1.05023377707454,674.859880698849,FALSE,TRUE
+"Methylation",19591,106,"matrix/array",0,0,0,0,0.000237717017533381,0.852310065501825,0.994016082809877,1.17622287482081,884.517645296039,FALSE,TRUE
+"Metabolomics",99,136,"matrix/array",0,0,0,0,0.0890000000727681,4.43999999882819,20.7725000002067,80.0000000014841,7080.49999802597,FALSE,TRUE

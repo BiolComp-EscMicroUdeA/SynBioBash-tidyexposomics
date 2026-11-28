@@ -1,0 +1,6 @@
+phase,step,status,elapsed_sec,message
+ExWAS,M1_unadjusted_all_genes,PASS,69.304,"rows=3617064, nominal=98335, fdr<0.05=0, min_fdr=1"
+ExWAS,M2_native_covariates_with_NAs,FAIL,0.172,row dimension of design doesn't match column dimension of data object
+ExWAS,M3a_nonNA_covariates_all_166,PASS,224.457,"rows=3617064, nominal=84070, fdr<0.05=0, min_fdr=1"
+ExWAS,M3b_complete_case_smoking_149,PASS,216.798,"rows=3617064, nominal=104094, fdr<0.05=0, min_fdr=0.4112"
+ExWAS,M4_unadjusted_top20pct_variance,PASS,22.661,"rows=723492, nominal=15818, fdr<0.05=0, min_fdr=1"

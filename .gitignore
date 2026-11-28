@@ -26,6 +26,7 @@ results/tables/*
 !results/tables/.gitkeep
 results/reports/*
 !results/reports/.gitkeep
+!results/reports/hca_lung_dissection_report.md
 
 # Quarto / RMarkdown cache y salidas intermedias
 *_cache/
@@ -39,3 +40,4 @@ Thumbs.db
 # Otras cosas
 preguntas_PI_proyecto.md
 active_testing.R
+diagnostico_madurez_proyecto.md

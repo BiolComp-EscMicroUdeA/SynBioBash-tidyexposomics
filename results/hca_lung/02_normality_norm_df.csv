@@ -1,0 +1,15 @@
+statistic,p.value,method,exposure
+0.9505621824734276,1.4198153145839657e-5,Shapiro-Wilk normality test,age_or_mean_of_age_range
+0.836683830381208,2.4344928215552456e-12,Shapiro-Wilk normality test,BMI
+0.9903686110005454,0.3234155054419907,Shapiro-Wilk normality test,PM2_5
+0.9939596520631834,0.727460662167629,Shapiro-Wilk normality test,PM10
+0.9921441264401718,0.5024817356844324,Shapiro-Wilk normality test,NO2
+0.9847886275628951,0.06684290861189568,Shapiro-Wilk normality test,O3
+0.9872701544813615,0.13701220239822776,Shapiro-Wilk normality test,SO2
+0.9878774780368849,0.16294333288840782,Shapiro-Wilk normality test,benzene
+0.9863075276410451,0.10383893430131116,Shapiro-Wilk normality test,formaldehyde
+0.9834732240864003,0.045634234173516405,Shapiro-Wilk normality test,diesel_exhaust
+0.992485732358303,0.5428204873191453,Shapiro-Wilk normality test,indoor_VOC
+0.9918663086170374,0.4709096748031897,Shapiro-Wilk normality test,wood_smoke
+0.9931087331307826,0.6197367048919349,Shapiro-Wilk normality test,traffic_noise
+0.9897240333475689,0.27232185749993043,Shapiro-Wilk normality test,radon

@@ -1,13 +1,13 @@
-Fase,Funcion,Estado,Mensaje
-Tidy,pivot_sample,PASS,OK
-Tidy,pivot_feature,PASS,OK
-Tidy,pivot_exp,FAIL,"Sample order mismatch detected in assay: exposures
+phase,step,status,elapsed_sec,message
+Tidy,pivot_sample,PASS,0.428,OK
+Tidy,pivot_feature,PASS,1.762,OK
+Tidy,pivot_exp,FAIL,0.329,"Sample order mismatch detected in assay: exposures
 Ensure the samples in colData are aligned with the assay samples."
-Viz,plot_association,PASS,OK
-Viz,plot_volcano,PASS,OK
-Viz,plot_factor_summary,PASS,OK
-Viz,run_and_plot_network,FAIL,"'arg' should be one of “degs”, “omics”, “factors”, “factor_features”, “exposures”, “degs_feature_cor”, “omics_feature_cor”, “factor_features_feature_cor”"
-Viz,plot_enrichment,FAIL,argument is of length zero
-Nuevos,run_pca + plot_pca,PASS,OK
-Nuevos,run_normality_check,PASS,OK
-Nuevos,run_impute_missing,PASS,OK
+Viz,plot_association,PASS,1.757,OK
+Viz,plot_volcano,PASS,2.621,OK
+Viz,plot_factor_summary,PASS,0.338,OK
+Viz,run_and_plot_network,FAIL,0.001,No correlation data found for feature_type = 'degs'
+Viz,plot_enrichment,FAIL,0.029,argument is of length zero
+Compute,run_pca + plot_pca,PASS,16.037,OK
+Compute,run_normality_check + plot_normality_summary,PASS,1.718,OK
+Compute,run_impute_missing,PASS,0.349,OK

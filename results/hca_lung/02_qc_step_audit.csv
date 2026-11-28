@@ -1,0 +1,9 @@
+phase,step,status,elapsed_sec,message
+Tidy,pivot_sample,PASS,0.042,OK
+Tidy,pivot_feature,PASS,0.532,OK
+Tidy,pivot_exp(Macrophages),PASS,6.192,OK
+Tidy,pivot_exp(AT2),PASS,1.572,OK
+QC,plot_missing(summary),PASS,3.827,OK
+QC,"plot_missing(lollipop, Exposure)",PASS,3.887,OK
+QC,run_normality_check + plot_normality_summary,PASS,0.681,OK
+QC,run_pca + plot_pca,PASS,22.959,"common_samples=21, stacked_features=301436, outliers=0"
