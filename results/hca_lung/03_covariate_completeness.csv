@@ -1,0 +1,13 @@
+scope,n_samples,n_complete_cases,n_dropped_by_na,collapsed_categorical_covariates,na_study,na_sex,na_age_or_mean_of_age_range,na_smoking_status,na_lung_condition
+ALL_COLDATA,166,149,17,,0,0,0,17,0
+Macrophages,115,101,14,,0,0,0,14,0
+AT2,86,80,6,,0,0,0,6,0
+Basal,97,88,9,,0,0,0,9,0
+EC_venous,106,103,3,,0,0,0,3,0
+T_cell_lineage,114,105,9,,0,0,0,9,0
+Fibroblasts,101,90,11,,0,0,0,11,0
+Multiciliated_lineage,138,126,12,,0,0,0,12,0
+B_cell_lineage,88,79,9,,0,0,0,9,0
+Secretory,137,125,12,,0,0,0,12,0
+Monocytes,103,93,10,,0,0,0,10,0
+Dendritic_cells,127,116,11,,0,0,0,11,0
